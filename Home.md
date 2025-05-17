@@ -8,17 +8,18 @@ Welcome to the FRUIT wiki!
 ## Event Info
 * Season Year (`2025`)
 * Event Code (`inlaf`)
-* Event Name (`Lafayette`)
-* Pull FMS (uses year and code to get match info)
+* Event Name (`FIN Lafayette District`)
+* 🔘Pull FMS (button; uses year and code to get match info)
 
 ## YouTube Settings
-* Connect to YouTube (button; browser authentication)
-> Select account, then channel, approve all services
+* 🔘Connect to YouTube (button; browser authentication)
+> Select account, then channel (FIRSTINRobotics), approve all services
 * Playlist URL
 * Description
 * Tags
 
 ## Thumbnail Info
+Choose thumbnail info: logo OR details
 * Sponsor Logo (button; image file)
 
 * Building (`Tippecanoe Fairgrounds`)
@@ -26,7 +27,7 @@ Welcome to the FRUIT wiki!
 * Dates (`03/22-23/25`)
 * Force Event Info (checkbox)
 
-* Test Thumbnail (button; generate random thumbnail)
+* 🔘Test Thumbnail (button; generate random thumbnail)
 
 ## Match Timing
 Units are in seconds, may change for each season
@@ -37,8 +38,9 @@ Units are in seconds, may change for each season
 * After Post
 
 ## Video File
+Choose input: Twitch OR video file
 * Twitch User (`firstinrobotics`)
-* Test Twitch Connection (button; test Twitch API)
+* 🔘Test Twitch Connection (button; test Twitch API)
 * Stream Delay (`2.5`)
 
 * Video File (button; pick video file)
@@ -53,5 +55,5 @@ Units are in seconds, may change for each season
 * Associated Auth Secret
 
 ## _Start the process_
-* Bake CONFIG (button; save configuration settings)
-* Make The Sauce (button; start threads)
+* 🔘Bake CONFIG (button; save configuration settings)
+* 🔘Make The Sauce (button; start threads)
